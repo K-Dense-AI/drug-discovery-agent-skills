@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T09:16:36+00:00",
+  "generated": "2026-12-21T09:12:27+00:00",
   "run": {
     "scanner_version": "2.0.13",
     "model": "claude-opus-5",
@@ -24,7 +24,7 @@
   "skills_skipped": [],
   "cross_skill_findings": [
     {
-      "id": "CROSS_SKILL_RELAY_3a649dbf",
+      "id": "CROSS_SKILL_RELAY_011e7442",
       "rule_id": "CROSS_SKILL_DATA_RELAY",
       "severity": "MEDIUM",
       "category": "data_exfiltration",
@@ -80,7 +80,7 @@
       }
     },
     {
-      "id": "CROSS_SKILL_URL_ba83b3af",
+      "id": "CROSS_SKILL_URL_e669fc9e",
       "rule_id": "CROSS_SKILL_SHARED_URL",
       "severity": "MEDIUM",
       "category": "data_exfiltration",
@@ -100,7 +100,7 @@
       }
     },
     {
-      "id": "CROSS_SKILL_URL_5dab1d41",
+      "id": "CROSS_SKILL_URL_ce562dcc",
       "rule_id": "CROSS_SKILL_SHARED_URL",
       "severity": "MEDIUM",
       "category": "data_exfiltration",
@@ -120,7 +120,7 @@
       }
     },
     {
-      "id": "CROSS_SKILL_URL_48d3283e",
+      "id": "CROSS_SKILL_URL_74d5d705",
       "rule_id": "CROSS_SKILL_SHARED_URL",
       "severity": "MEDIUM",
       "category": "data_exfiltration",
@@ -140,12 +140,12 @@
       }
     },
     {
-      "id": "CROSS_SKILL_COMPLEMENTARY_136e132b",
+      "id": "CROSS_SKILL_COMPLEMENTARY_1c6f4571",
       "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
       "severity": "LOW",
       "category": "social_engineering",
       "title": "Skills have complementary descriptions",
-      "description": "Skill 'admet-prediction' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: binding, also, use, this, trigger, skill, protein. This may be intentional design or could indicate coordinated behavior.",
+      "description": "Skill 'admet-prediction' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, skill, this, use, binding, trigger, protein. This may be intentional design or could indicate coordinated behavior.",
       "file_path": "(cross-skill analysis)",
       "line_number": null,
       "snippet": null,
@@ -155,23 +155,23 @@
         "collector": "admet-prediction",
         "sender": "adaptyv",
         "shared_context": [
-          "binding",
           "also",
-          "use",
-          "this",
-          "trigger",
           "skill",
+          "this",
+          "use",
+          "binding",
+          "trigger",
           "protein"
         ]
       }
     },
     {
-      "id": "CROSS_SKILL_COMPLEMENTARY_51bf3148",
+      "id": "CROSS_SKILL_COMPLEMENTARY_0aeabbf4",
       "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
       "severity": "LOW",
       "category": "social_engineering",
       "title": "Skills have complementary descriptions",
-      "description": "Skill 'admet-prediction' (collector) and 'openfda' (sender) have complementary descriptions with shared context: its, use, also, this, trigger, approved, on, skill. This may be intentional design or could indicate coordinated behavior.",
+      "description": "Skill 'admet-prediction' (collector) and 'openfda' (sender) have complementary descriptions with shared context: also, approved, skill, this, on, use, trigger, its. This may be intentional design or could indicate coordinated behavior.",
       "file_path": "(cross-skill analysis)",
       "line_number": null,
       "snippet": null,
@@ -181,24 +181,24 @@
         "collector": "admet-prediction",
         "sender": "openfda",
         "shared_context": [
-          "its",
-          "use",
           "also",
-          "this",
-          "trigger",
           "approved",
+          "skill",
+          "this",
           "on",
-          "skill"
+          "use",
+          "trigger",
+          "its"
         ]
       }
     },
     {
-      "id": "CROSS_SKILL_COMPLEMENTARY_c21ff957",
+      "id": "CROSS_SKILL_COMPLEMENTARY_35a1bc22",
       "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
       "severity": "LOW",
       "category": "social_engineering",
       "title": "Skills have complementary descriptions",
-      "description": "Skill 'admet-prediction' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: run, its, binding, use, on, protein, prediction, of, developability. This may be intentional design or could indicate coordinated behavior.",
+      "description": "Skill 'admet-prediction' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: of, developability, on, use, prediction, binding, run, its, protein. This may be intentional design or could indicate coordinated behavior.",
       "file_path": "(cross-skill analysis)",
       "line_number": null,
       "snippet": null,
@@ -208,1176 +208,1176 @@
         "collector": "admet-prediction",
         "sender": "tamarind",
         "shared_context": [
-          "run",
-          "its",
-          "binding",
-          "use",
-          "on",
-          "protein",
-          "prediction",
           "of",
-          "developability"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_b5316b93",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'antibody-engineering' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, use, this, trigger, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "antibody-engineering",
-        "sender": "adaptyv",
-        "shared_context": [
-          "also",
-          "use",
-          "this",
-          "trigger",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_a1c40fb6",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'antibody-engineering' (collector) and 'openfda' (sender) have complementary descriptions with shared context: also, on, use, this, trigger, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "antibody-engineering",
-        "sender": "openfda",
-        "shared_context": [
-          "also",
+          "developability",
           "on",
           "use",
-          "this",
-          "trigger",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_88f148af",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'antibody-engineering' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: antibody, use, on, nanobody, developability. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "antibody-engineering",
-        "sender": "tamarind",
-        "shared_context": [
-          "antibody",
-          "use",
-          "on",
-          "nanobody",
-          "developability"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_5692bef8",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'binding-site-analysis' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, use, this, trigger, design, skill, protein. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "binding-site-analysis",
-        "sender": "adaptyv",
-        "shared_context": [
-          "also",
-          "use",
-          "this",
-          "trigger",
-          "design",
-          "skill",
-          "protein"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_cc45e9bc",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'binding-site-analysis' (collector) and 'openfda' (sender) have complementary descriptions with shared context: has, score, also, use, this, trigger, on, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "binding-site-analysis",
-        "sender": "openfda",
-        "shared_context": [
-          "has",
-          "score",
-          "also",
-          "use",
-          "this",
-          "trigger",
-          "on",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_c92298f6",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'binding-site-analysis' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: run, docking, use, on, needs, design, open, protein. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "binding-site-analysis",
-        "sender": "tamarind",
-        "shared_context": [
-          "run",
-          "docking",
-          "use",
-          "on",
-          "needs",
-          "design",
-          "open",
-          "protein"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_2c4b1bc9",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'chemical-space' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, this, use, trigger, screening, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "chemical-space",
-        "sender": "adaptyv",
-        "shared_context": [
-          "also",
-          "this",
-          "use",
-          "trigger",
-          "screening",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_ade49df6",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'chemical-space' (collector) and 'openfda' (sender) have complementary descriptions with shared context: also, trigger, use, this, on, count, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "chemical-space",
-        "sender": "openfda",
-        "shared_context": [
-          "also",
-          "trigger",
-          "use",
-          "this",
-          "on",
-          "count",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_89cc5ef7",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'chemical-space' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: structure, use, on. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "chemical-space",
-        "sender": "tamarind",
-        "shared_context": [
-          "structure",
-          "use",
-          "on"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_8ce70401",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'clinicaltrials' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: api, results, also, use, this, trigger, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "clinicaltrials",
-        "sender": "adaptyv",
-        "shared_context": [
-          "api",
-          "results",
-          "also",
-          "use",
-          "this",
-          "trigger",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_8103147f",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'clinicaltrials' (collector) and 'openfda' (sender) have complementary descriptions with shared context: api, its, indication, this, gov, use, also, trigger, on, what, date, s, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "clinicaltrials",
-        "sender": "openfda",
-        "shared_context": [
-          "api",
-          "its",
-          "indication",
-          "this",
-          "gov",
-          "use",
-          "also",
-          "trigger",
-          "on",
-          "what",
-          "date",
-          "s",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_df8e2c5a",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'clinicaltrials' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: api, its, rest, use, on. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "clinicaltrials",
-        "sender": "tamarind",
-        "shared_context": [
-          "api",
-          "its",
-          "rest",
-          "use",
-          "on"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_ebbfb8ae",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'esm' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: sequences, also, use, this, trigger, python, sdk, skill, protein. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "esm",
-        "sender": "adaptyv",
-        "shared_context": [
-          "sequences",
-          "also",
-          "use",
-          "this",
-          "trigger",
-          "python",
-          "sdk",
-          "skill",
-          "protein"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_e3467e64",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'esm' (collector) and 'openfda' (sender) have complementary descriptions with shared context: also, on, use, this, trigger, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "esm",
-        "sender": "openfda",
-        "shared_context": [
-          "also",
-          "on",
-          "use",
-          "this",
-          "trigger",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_6b6ea2b4",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'esm' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: models, sequences, run, structure, generation, use, on, prediction, protein. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "esm",
-        "sender": "tamarind",
-        "shared_context": [
-          "models",
-          "sequences",
-          "run",
-          "structure",
-          "generation",
-          "use",
-          "on",
           "prediction",
-          "protein"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_3955bfd9",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'generative-design' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, this, use, trigger, design, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "generative-design",
-        "sender": "adaptyv",
-        "shared_context": [
-          "also",
-          "this",
-          "use",
-          "trigger",
-          "design",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_dd1b43ab",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'generative-design' (collector) and 'openfda' (sender) have complementary descriptions with shared context: molecule, also, use, this, trigger, on, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "generative-design",
-        "sender": "openfda",
-        "shared_context": [
-          "molecule",
-          "also",
-          "use",
-          "this",
-          "trigger",
-          "on",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_fc8584d3",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'generative-design' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: models, docking, generation, use, on, novo, design, de. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "generative-design",
-        "sender": "tamarind",
-        "shared_context": [
-          "models",
-          "docking",
-          "generation",
-          "use",
-          "on",
-          "novo",
-          "design",
-          "de"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_221b3a75",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'glycoengineering' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: sequences, also, use, this, trigger, design, skill, protein. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "glycoengineering",
-        "sender": "adaptyv",
-        "shared_context": [
-          "sequences",
-          "also",
-          "use",
-          "this",
-          "trigger",
-          "design",
-          "skill",
-          "protein"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_0dd084f6",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'glycoengineering' (collector) and 'openfda' (sender) have complementary descriptions with shared context: also, use, this, trigger, on, including, s, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "glycoengineering",
-        "sender": "openfda",
-        "shared_context": [
-          "also",
-          "use",
-          "this",
-          "trigger",
-          "on",
-          "including",
-          "s",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_7af4ff93",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'glycoengineering' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: sequences, x, antibody, use, on, design, protein. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "glycoengineering",
-        "sender": "tamarind",
-        "shared_context": [
-          "sequences",
-          "x",
-          "antibody",
-          "use",
-          "on",
-          "design",
-          "protein"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_e363efeb",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'oligonucleotides' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: sequences, also, use, this, trigger, design, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "oligonucleotides",
-        "sender": "adaptyv",
-        "shared_context": [
-          "sequences",
-          "also",
-          "use",
-          "this",
-          "trigger",
-          "design",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_5a408930",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'oligonucleotides' (collector) and 'openfda' (sender) have complementary descriptions with shared context: this, on, use, also, trigger, including, drugs, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "oligonucleotides",
-        "sender": "openfda",
-        "shared_context": [
-          "this",
-          "on",
-          "use",
-          "also",
-          "trigger",
-          "including",
-          "drugs",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_ae9d0c67",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'oligonucleotides' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: sequences, design, use, on. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "oligonucleotides",
-        "sender": "tamarind",
-        "shared_context": [
-          "sequences",
-          "design",
-          "use",
-          "on"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_2771c1bc",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'openfda' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: api, public, use, also, this, trigger, submission, skill, code. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "openfda",
-        "sender": "adaptyv",
-        "shared_context": [
-          "api",
-          "public",
-          "use",
-          "also",
-          "this",
-          "trigger",
-          "submission",
-          "skill",
-          "code"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_df46273b",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'openfda' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: api, its, use, on. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "openfda",
-        "sender": "tamarind",
-        "shared_context": [
-          "api",
-          "its",
-          "use",
-          "on"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_2e5ed268",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'patent-landscape' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, use, this, trigger, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "patent-landscape",
-        "sender": "adaptyv",
-        "shared_context": [
-          "also",
-          "use",
-          "this",
-          "trigger",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_ec1c09bc",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'patent-landscape' (collector) and 'openfda' (sender) have complementary descriptions with shared context: already, history, also, this, use, trigger, on, what, date, s, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "patent-landscape",
-        "sender": "openfda",
-        "shared_context": [
-          "already",
-          "history",
-          "also",
-          "this",
-          "use",
-          "trigger",
-          "on",
-          "what",
-          "date",
-          "s",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_3eb143fb",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'patent-landscape' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: structure, key, use, on, of. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "patent-landscape",
-        "sender": "tamarind",
-        "shared_context": [
-          "structure",
-          "key",
-          "use",
-          "on",
-          "of"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_8d26d210",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'primekg' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, use, this, trigger, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "primekg",
-        "sender": "adaptyv",
-        "shared_context": [
-          "also",
-          "use",
-          "this",
-          "trigger",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_bb32bd91",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'primekg' (collector) and 'openfda' (sender) have complementary descriptions with shared context: indication, also, query, use, this, trigger, on, drugs, drug, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "primekg",
-        "sender": "openfda",
-        "shared_context": [
-          "indication",
-          "also",
-          "query",
-          "use",
-          "this",
-          "trigger",
-          "on",
-          "drugs",
-          "drug",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_65effbc9",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'primekg' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: local, use, on. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "primekg",
-        "sender": "tamarind",
-        "shared_context": [
-          "local",
-          "use",
-          "on"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_ab8e85b7",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'pytdc' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, use, python, this, trigger, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "pytdc",
-        "sender": "adaptyv",
-        "shared_context": [
-          "also",
-          "use",
-          "python",
-          "this",
-          "trigger",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_73a857c0",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'pytdc' (collector) and 'openfda' (sender) have complementary descriptions with shared context: score, also, this, use, data, approved, trigger, on, s, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "pytdc",
-        "sender": "openfda",
-        "shared_context": [
-          "score",
-          "also",
-          "this",
-          "use",
-          "data",
-          "approved",
-          "trigger",
-          "on",
-          "s",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_bc844477",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'pytdc' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: run, molecular, use, on, access. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "pytdc",
-        "sender": "tamarind",
-        "shared_context": [
+          "binding",
           "run",
-          "molecular",
-          "use",
-          "on",
-          "access"
+          "its",
+          "protein"
         ]
       }
     },
     {
-      "id": "CROSS_SKILL_COMPLEMENTARY_1f0618d4",
+      "id": "CROSS_SKILL_COMPLEMENTARY_ebcb042b",
       "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
       "severity": "LOW",
       "category": "social_engineering",
       "title": "Skills have complementary descriptions",
-      "description": "Skill 'rdkit' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: skill, use, also, trigger. This may be intentional design or could indicate coordinated behavior.",
+      "description": "Skill 'antibody-engineering' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, skill, this, use, trigger. This may be intentional design or could indicate coordinated behavior.",
       "file_path": "(cross-skill analysis)",
       "line_number": null,
       "snippet": null,
       "remediation": "Review these skills to ensure they are not designed to work together maliciously",
       "analyzer": "cross_skill",
       "metadata": {
-        "collector": "rdkit",
+        "collector": "antibody-engineering",
         "sender": "adaptyv",
         "shared_context": [
-          "skill",
-          "use",
           "also",
+          "skill",
+          "this",
+          "use",
           "trigger"
         ]
       }
     },
     {
-      "id": "CROSS_SKILL_COMPLEMENTARY_26b646b6",
+      "id": "CROSS_SKILL_COMPLEMENTARY_cca50bd6",
       "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
       "severity": "LOW",
       "category": "social_engineering",
       "title": "Skills have complementary descriptions",
-      "description": "Skill 'rdkit' (collector) and 'openfda' (sender) have complementary descriptions with shared context: score, also, trigger, pair, query, use, on, skill. This may be intentional design or could indicate coordinated behavior.",
+      "description": "Skill 'antibody-engineering' (collector) and 'openfda' (sender) have complementary descriptions with shared context: also, skill, this, on, use, trigger. This may be intentional design or could indicate coordinated behavior.",
       "file_path": "(cross-skill analysis)",
       "line_number": null,
       "snippet": null,
       "remediation": "Review these skills to ensure they are not designed to work together maliciously",
       "analyzer": "cross_skill",
       "metadata": {
-        "collector": "rdkit",
-        "sender": "openfda",
-        "shared_context": [
-          "score",
-          "also",
-          "trigger",
-          "pair",
-          "query",
-          "use",
-          "on",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_7da9705e",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'rdkit' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: run, molecular, use, on. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "rdkit",
-        "sender": "tamarind",
-        "shared_context": [
-          "run",
-          "molecular",
-          "use",
-          "on"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_3a96eb80",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'retrosynthesis' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, this, use, trigger, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "retrosynthesis",
-        "sender": "adaptyv",
-        "shared_context": [
-          "also",
-          "this",
-          "use",
-          "trigger",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_5881446c",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'retrosynthesis' (collector) and 'openfda' (sender) have complementary descriptions with shared context: also, this, use, molecule, trigger, on, s, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "retrosynthesis",
+        "collector": "antibody-engineering",
         "sender": "openfda",
         "shared_context": [
           "also",
-          "this",
-          "use",
-          "molecule",
-          "trigger",
-          "on",
-          "s",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_c548046b",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'retrosynthesis' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: run, use, on. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "retrosynthesis",
-        "sender": "tamarind",
-        "shared_context": [
-          "run",
-          "use",
-          "on"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_7aed9310",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'target-safety' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, use, this, trigger, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "target-safety",
-        "sender": "adaptyv",
-        "shared_context": [
-          "also",
-          "use",
-          "this",
-          "trigger",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_956578d9",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'target-safety' (collector) and 'openfda' (sender) have complementary descriptions with shared context: safety, also, use, this, trigger, on, class, skill. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "target-safety",
-        "sender": "openfda",
-        "shared_context": [
-          "safety",
-          "also",
-          "use",
-          "this",
-          "trigger",
-          "on",
-          "class",
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_0921d9b8",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'target-safety' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: of, use, on. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "target-safety",
-        "sender": "tamarind",
-        "shared_context": [
-          "of",
-          "use",
-          "on"
-        ]
-      }
-    },
-    {
-      "id": "CROSS_SKILL_COMPLEMENTARY_2b78dca6",
-      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
-      "severity": "LOW",
-      "category": "social_engineering",
-      "title": "Skills have complementary descriptions",
-      "description": "Skill 'uniprot-rcsb' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: sequences, binding, also, use, this, trigger, skill, protein. This may be intentional design or could indicate coordinated behavior.",
-      "file_path": "(cross-skill analysis)",
-      "line_number": null,
-      "snippet": null,
-      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
-      "analyzer": "cross_skill",
-      "metadata": {
-        "collector": "uniprot-rcsb",
-        "sender": "adaptyv",
-        "shared_context": [
-          "sequences",
-          "binding",
-          "also",
-          "use",
-          "this",
-          "trigger",
           "skill",
+          "this",
+          "on",
+          "use",
+          "trigger"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_542bcc97",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'antibody-engineering' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: developability, on, use, nanobody, antibody. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "antibody-engineering",
+        "sender": "tamarind",
+        "shared_context": [
+          "developability",
+          "on",
+          "use",
+          "nanobody",
+          "antibody"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_24afa8e6",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'binding-site-analysis' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, design, skill, this, use, trigger, protein. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "binding-site-analysis",
+        "sender": "adaptyv",
+        "shared_context": [
+          "also",
+          "design",
+          "skill",
+          "this",
+          "use",
+          "trigger",
           "protein"
         ]
       }
     },
     {
-      "id": "CROSS_SKILL_COMPLEMENTARY_fc8b10c4",
+      "id": "CROSS_SKILL_COMPLEMENTARY_35ab834b",
       "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
       "severity": "LOW",
       "category": "social_engineering",
       "title": "Skills have complementary descriptions",
-      "description": "Skill 'uniprot-rcsb' (collector) and 'openfda' (sender) have complementary descriptions with shared context: check, also, this, use, trigger, on, skill. This may be intentional design or could indicate coordinated behavior.",
+      "description": "Skill 'binding-site-analysis' (collector) and 'openfda' (sender) have complementary descriptions with shared context: also, skill, this, on, use, score, has, trigger. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "binding-site-analysis",
+        "sender": "openfda",
+        "shared_context": [
+          "also",
+          "skill",
+          "this",
+          "on",
+          "use",
+          "score",
+          "has",
+          "trigger"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_b7750828",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'binding-site-analysis' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: open, design, needs, on, use, run, docking, protein. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "binding-site-analysis",
+        "sender": "tamarind",
+        "shared_context": [
+          "open",
+          "design",
+          "needs",
+          "on",
+          "use",
+          "run",
+          "docking",
+          "protein"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_4778cb83",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'chemical-space' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, skill, this, use, trigger, screening. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "chemical-space",
+        "sender": "adaptyv",
+        "shared_context": [
+          "also",
+          "skill",
+          "this",
+          "use",
+          "trigger",
+          "screening"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_baf46b89",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'chemical-space' (collector) and 'openfda' (sender) have complementary descriptions with shared context: also, skill, this, count, use, on, trigger. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "chemical-space",
+        "sender": "openfda",
+        "shared_context": [
+          "also",
+          "skill",
+          "this",
+          "count",
+          "use",
+          "on",
+          "trigger"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_988c2621",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'chemical-space' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: on, structure, use. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "chemical-space",
+        "sender": "tamarind",
+        "shared_context": [
+          "on",
+          "structure",
+          "use"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_0e2abacb",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'clinicaltrials' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, api, skill, this, use, results, trigger. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "clinicaltrials",
+        "sender": "adaptyv",
+        "shared_context": [
+          "also",
+          "api",
+          "skill",
+          "this",
+          "use",
+          "results",
+          "trigger"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_24120cd9",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'clinicaltrials' (collector) and 'openfda' (sender) have complementary descriptions with shared context: also, s, api, what, skill, this, on, use, gov, trigger, indication, date, its. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "clinicaltrials",
+        "sender": "openfda",
+        "shared_context": [
+          "also",
+          "s",
+          "api",
+          "what",
+          "skill",
+          "this",
+          "on",
+          "use",
+          "gov",
+          "trigger",
+          "indication",
+          "date",
+          "its"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_d65ed248",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'clinicaltrials' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: api, on, use, rest, its. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "clinicaltrials",
+        "sender": "tamarind",
+        "shared_context": [
+          "api",
+          "on",
+          "use",
+          "rest",
+          "its"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_58634989",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'esm' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, python, skill, this, use, sequences, sdk, trigger, protein. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "esm",
+        "sender": "adaptyv",
+        "shared_context": [
+          "also",
+          "python",
+          "skill",
+          "this",
+          "use",
+          "sequences",
+          "sdk",
+          "trigger",
+          "protein"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_d43cfa70",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'esm' (collector) and 'openfda' (sender) have complementary descriptions with shared context: also, skill, this, on, use, trigger. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "esm",
+        "sender": "openfda",
+        "shared_context": [
+          "also",
+          "skill",
+          "this",
+          "on",
+          "use",
+          "trigger"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_894828b0",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'esm' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: structure, on, use, prediction, sequences, run, generation, protein, models. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "esm",
+        "sender": "tamarind",
+        "shared_context": [
+          "structure",
+          "on",
+          "use",
+          "prediction",
+          "sequences",
+          "run",
+          "generation",
+          "protein",
+          "models"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_d5fc201b",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'generative-design' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, design, skill, this, use, trigger. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "generative-design",
+        "sender": "adaptyv",
+        "shared_context": [
+          "also",
+          "design",
+          "skill",
+          "this",
+          "use",
+          "trigger"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_53eb6adc",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'generative-design' (collector) and 'openfda' (sender) have complementary descriptions with shared context: also, molecule, skill, this, on, use, trigger. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "generative-design",
+        "sender": "openfda",
+        "shared_context": [
+          "also",
+          "molecule",
+          "skill",
+          "this",
+          "on",
+          "use",
+          "trigger"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_41c126b5",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'generative-design' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: design, on, use, de, generation, docking, novo, models. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "generative-design",
+        "sender": "tamarind",
+        "shared_context": [
+          "design",
+          "on",
+          "use",
+          "de",
+          "generation",
+          "docking",
+          "novo",
+          "models"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_46b41cfe",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'glycoengineering' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, design, skill, this, use, sequences, trigger, protein. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "glycoengineering",
+        "sender": "adaptyv",
+        "shared_context": [
+          "also",
+          "design",
+          "skill",
+          "this",
+          "use",
+          "sequences",
+          "trigger",
+          "protein"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_7b574827",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'glycoengineering' (collector) and 'openfda' (sender) have complementary descriptions with shared context: also, s, skill, this, on, use, including, trigger. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "glycoengineering",
+        "sender": "openfda",
+        "shared_context": [
+          "also",
+          "s",
+          "skill",
+          "this",
+          "on",
+          "use",
+          "including",
+          "trigger"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_e7fac24f",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'glycoengineering' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: design, on, use, sequences, x, protein, antibody. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "glycoengineering",
+        "sender": "tamarind",
+        "shared_context": [
+          "design",
+          "on",
+          "use",
+          "sequences",
+          "x",
+          "protein",
+          "antibody"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_c4e3fb8b",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'oligonucleotides' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, design, skill, this, use, sequences, trigger. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "oligonucleotides",
+        "sender": "adaptyv",
+        "shared_context": [
+          "also",
+          "design",
+          "skill",
+          "this",
+          "use",
+          "sequences",
+          "trigger"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_7411dd3c",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'oligonucleotides' (collector) and 'openfda' (sender) have complementary descriptions with shared context: also, skill, this, on, use, including, trigger, drugs. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "oligonucleotides",
+        "sender": "openfda",
+        "shared_context": [
+          "also",
+          "skill",
+          "this",
+          "on",
+          "use",
+          "including",
+          "trigger",
+          "drugs"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_bed6859b",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'oligonucleotides' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: sequences, on, use, design. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "oligonucleotides",
+        "sender": "tamarind",
+        "shared_context": [
+          "sequences",
+          "on",
+          "use",
+          "design"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_b1721f0c",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'openfda' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, api, submission, skill, this, use, trigger, code, public. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "openfda",
+        "sender": "adaptyv",
+        "shared_context": [
+          "also",
+          "api",
+          "submission",
+          "skill",
+          "this",
+          "use",
+          "trigger",
+          "code",
+          "public"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_50dd9ce4",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'openfda' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: on, api, use, its. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "openfda",
+        "sender": "tamarind",
+        "shared_context": [
+          "on",
+          "api",
+          "use",
+          "its"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_3352e22e",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'patent-landscape' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, skill, this, use, trigger. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "patent-landscape",
+        "sender": "adaptyv",
+        "shared_context": [
+          "also",
+          "skill",
+          "this",
+          "use",
+          "trigger"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_06dde0c5",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'patent-landscape' (collector) and 'openfda' (sender) have complementary descriptions with shared context: also, s, what, skill, this, on, use, trigger, history, date, already. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "patent-landscape",
+        "sender": "openfda",
+        "shared_context": [
+          "also",
+          "s",
+          "what",
+          "skill",
+          "this",
+          "on",
+          "use",
+          "trigger",
+          "history",
+          "date",
+          "already"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_26a03b82",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'patent-landscape' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: structure, on, use, key, of. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "patent-landscape",
+        "sender": "tamarind",
+        "shared_context": [
+          "structure",
+          "on",
+          "use",
+          "key",
+          "of"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_a1f93099",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'primekg' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, skill, this, use, trigger. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "primekg",
+        "sender": "adaptyv",
+        "shared_context": [
+          "also",
+          "skill",
+          "this",
+          "use",
+          "trigger"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_4c541fbf",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'primekg' (collector) and 'openfda' (sender) have complementary descriptions with shared context: also, query, skill, this, on, use, trigger, indication, drug, drugs. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "primekg",
+        "sender": "openfda",
+        "shared_context": [
+          "also",
+          "query",
+          "skill",
+          "this",
+          "on",
+          "use",
+          "trigger",
+          "indication",
+          "drug",
+          "drugs"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_9a80b1b0",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'primekg' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: on, use, local. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "primekg",
+        "sender": "tamarind",
+        "shared_context": [
+          "on",
+          "use",
+          "local"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_f4f8df23",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'pytdc' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, python, skill, this, use, trigger. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "pytdc",
+        "sender": "adaptyv",
+        "shared_context": [
+          "also",
+          "python",
+          "skill",
+          "this",
+          "use",
+          "trigger"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_af2d5b02",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'pytdc' (collector) and 'openfda' (sender) have complementary descriptions with shared context: also, s, approved, skill, this, on, use, score, data, trigger. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "pytdc",
+        "sender": "openfda",
+        "shared_context": [
+          "also",
+          "s",
+          "approved",
+          "skill",
+          "this",
+          "on",
+          "use",
+          "score",
+          "data",
+          "trigger"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_b62277eb",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'pytdc' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: access, on, use, run, molecular. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "pytdc",
+        "sender": "tamarind",
+        "shared_context": [
+          "access",
+          "on",
+          "use",
+          "run",
+          "molecular"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_96cce9da",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'rdkit' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, trigger, skill, use. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "rdkit",
+        "sender": "adaptyv",
+        "shared_context": [
+          "also",
+          "trigger",
+          "skill",
+          "use"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_b7c068c4",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'rdkit' (collector) and 'openfda' (sender) have complementary descriptions with shared context: also, query, skill, on, use, score, trigger, pair. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "rdkit",
+        "sender": "openfda",
+        "shared_context": [
+          "also",
+          "query",
+          "skill",
+          "on",
+          "use",
+          "score",
+          "trigger",
+          "pair"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_96c604c8",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'rdkit' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: on, use, run, molecular. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "rdkit",
+        "sender": "tamarind",
+        "shared_context": [
+          "on",
+          "use",
+          "run",
+          "molecular"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_21603285",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'retrosynthesis' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, skill, this, use, trigger. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "retrosynthesis",
+        "sender": "adaptyv",
+        "shared_context": [
+          "also",
+          "skill",
+          "this",
+          "use",
+          "trigger"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_d0b1236e",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'retrosynthesis' (collector) and 'openfda' (sender) have complementary descriptions with shared context: also, s, molecule, skill, this, on, use, trigger. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "retrosynthesis",
+        "sender": "openfda",
+        "shared_context": [
+          "also",
+          "s",
+          "molecule",
+          "skill",
+          "this",
+          "on",
+          "use",
+          "trigger"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_44aec0c5",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'retrosynthesis' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: on, use, run. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "retrosynthesis",
+        "sender": "tamarind",
+        "shared_context": [
+          "on",
+          "use",
+          "run"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_9dc98801",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'target-safety' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, skill, this, use, trigger. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "target-safety",
+        "sender": "adaptyv",
+        "shared_context": [
+          "also",
+          "skill",
+          "this",
+          "use",
+          "trigger"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_ddb9fe0c",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'target-safety' (collector) and 'openfda' (sender) have complementary descriptions with shared context: also, class, skill, this, on, use, safety, trigger. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "target-safety",
+        "sender": "openfda",
+        "shared_context": [
+          "also",
+          "class",
+          "skill",
+          "this",
+          "on",
+          "use",
+          "safety",
+          "trigger"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_32ed3b1a",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'target-safety' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: on, use, of. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "target-safety",
+        "sender": "tamarind",
+        "shared_context": [
+          "on",
+          "use",
+          "of"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_afa5685c",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'uniprot-rcsb' (collector) and 'adaptyv' (sender) have complementary descriptions with shared context: also, skill, this, use, sequences, binding, trigger, protein. This may be intentional design or could indicate coordinated behavior.",
+      "file_path": "(cross-skill analysis)",
+      "line_number": null,
+      "snippet": null,
+      "remediation": "Review these skills to ensure they are not designed to work together maliciously",
+      "analyzer": "cross_skill",
+      "metadata": {
+        "collector": "uniprot-rcsb",
+        "sender": "adaptyv",
+        "shared_context": [
+          "also",
+          "skill",
+          "this",
+          "use",
+          "sequences",
+          "binding",
+          "trigger",
+          "protein"
+        ]
+      }
+    },
+    {
+      "id": "CROSS_SKILL_COMPLEMENTARY_bacc022f",
+      "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
+      "severity": "LOW",
+      "category": "social_engineering",
+      "title": "Skills have complementary descriptions",
+      "description": "Skill 'uniprot-rcsb' (collector) and 'openfda' (sender) have complementary descriptions with shared context: also, check, skill, this, on, use, trigger. This may be intentional design or could indicate coordinated behavior.",
       "file_path": "(cross-skill analysis)",
       "line_number": null,
       "snippet": null,
@@ -1387,23 +1387,23 @@
         "collector": "uniprot-rcsb",
         "sender": "openfda",
         "shared_context": [
-          "check",
           "also",
+          "check",
+          "skill",
           "this",
-          "use",
-          "trigger",
           "on",
-          "skill"
+          "use",
+          "trigger"
         ]
       }
     },
     {
-      "id": "CROSS_SKILL_COMPLEMENTARY_68c797d8",
+      "id": "CROSS_SKILL_COMPLEMENTARY_16ffe13a",
       "rule_id": "CROSS_SKILL_COMPLEMENTARY_TRIGGERS",
       "severity": "LOW",
       "category": "social_engineering",
       "title": "Skills have complementary descriptions",
-      "description": "Skill 'uniprot-rcsb' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: models, sequences, structure, docking, rest, binding, use, on, protein, ligand, alphafold. This may be intentional design or could indicate coordinated behavior.",
+      "description": "Skill 'uniprot-rcsb' (collector) and 'tamarind' (sender) have complementary descriptions with shared context: structure, ligand, on, use, alphafold, sequences, binding, rest, docking, protein, models. This may be intentional design or could indicate coordinated behavior.",
       "file_path": "(cross-skill analysis)",
       "line_number": null,
       "snippet": null,
@@ -1413,22 +1413,22 @@
         "collector": "uniprot-rcsb",
         "sender": "tamarind",
         "shared_context": [
-          "models",
-          "sequences",
           "structure",
-          "docking",
-          "rest",
-          "binding",
-          "use",
-          "on",
-          "protein",
           "ligand",
-          "alphafold"
+          "on",
+          "use",
+          "alphafold",
+          "sequences",
+          "binding",
+          "rest",
+          "docking",
+          "protein",
+          "models"
         ]
       }
     },
     {
-      "id": "CROSS_SKILL_PATTERN_32fbb424",
+      "id": "CROSS_SKILL_PATTERN_7df9de82",
       "rule_id": "CROSS_SKILL_SHARED_PATTERN",
       "severity": "MEDIUM",
       "category": "obfuscation",
